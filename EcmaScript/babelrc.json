@@ -1,0 +1,19 @@
+{
+  "presets": [
+    [
+      "@babel/env",
+      {
+        "targets": {
+          "node": "current"
+        }
+      }
+    ]
+  ],
+  "plugins": [
+    ["transform-import-extension", { "js": "js", "json": "json" }]
+  ],
+  "ignore": [
+    "node_modules/*",
+    "**.md"
+  ]
+}
