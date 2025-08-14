@@ -1,0 +1,23 @@
+{
+  "name": "ecmascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "bundle": "rimraf dist && babel --config-file ./babelrc.json --out-dir dist --no-copy-ignored .",
+    "start": "npm run bundle && node dist/index.js"
+  },
+  "author": "Pholenk",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.0",
+    "@babel/core": "^7.28.0",
+    "@babel/node": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "babel-plugin-transform-import-extension": "^1.0.3",
+    "rimraf": "^6.0.1"
+  }
+}
